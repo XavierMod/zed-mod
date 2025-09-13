@@ -1,0 +1,7 @@
+id = "mod"
+name = "Mod"
+version = "0.1.8"
+schema_version = 1
+authors = ["Xavier Mod <hi.xavier.mod@gmail.com>"]
+description = "Xavier Mod's dark theme"
+repository = "https://github.com/XavierMod/zed-mod"

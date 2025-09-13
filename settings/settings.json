@@ -1,0 +1,56 @@
+{
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "git_panel": {
+    "dock": "right"
+  },
+  "agent": {
+    "default_model": {
+      "provider": "openai",
+      "model": "gpt-5"
+    },
+    "default_profile": "ask",
+    "dock": "left"
+  },
+  "project_panel": {
+    "dock": "right"
+  },
+  "chat_panel": {
+    "button": "always"
+  },
+  "languages": {
+    "TypeScript": {
+      "language_servers": ["typescript-language-server", "!vtsls", "..."],
+      "code_actions_on_format": {
+        "source.organizeImports": true,
+        "source.fixAll.eslint": true
+      }
+    },
+    "TSX": {
+      "language_servers": ["typescript-language-server", "!vtsls", "..."],
+      "code_actions_on_format": {
+        "source.organizeImports": true,
+        "source.fixAll.eslint": true
+      }
+    }
+  },
+  "terminal": {
+    "cursor_shape": "bar",
+    "blinking": "on",
+    "shell": "system",
+    "default_height": 20
+  },
+  "base_keymap": "Cursor",
+  "soft_wrap": "editor_width",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Mod"
+  },
+  "ui_font_family": ".SystemUIFont",
+  "ui_font_size": 14,
+  "agent_font_size": 15,
+  "buffer_font_size": 12
+}
